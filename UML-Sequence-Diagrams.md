@@ -1,0 +1,36 @@
+Relevant UMLs of the application, using http://weidagang.github.io/text-diagram/
+
+## Magnetic Card-Swipe Lookup
+```
+object YaleIDLookup YaleCardSwipe YaleLDAP
+YaleIDLookup->YaleCardSwipe: magnetic id number
+note right of YaleCardSwipe: lookup in Oracle
+YaleCardSwipe->YaleIDLookup: uid
+YaleIDLookup->YaleLDAP: uid
+note right of YaleLDAP: lookup more relevant information
+YaleLDAP->YaleIDLookup: useful hash of person attributes
+```
+```
++---------------+            +---------------+            +-----------+
+| YaleIDLookup  |            | YaleCardSwipe |            | YaleLDAP  |
++---------------+            +---------------+            +-----------+
+        |                            |                          |
+        | magnetic id number         |                          |
+        |--------------------------->|                          |
+        |                            | -------------------\     |
+        |                            |-| lookup in Oracle |     |
+        |                            | |------------------|     |
+        |                            |                          |
+        |                        uid |                          |
+        |<---------------------------|                          |
+        |                            |                          |
+        | uid                        |                          |
+        |------------------------------------------------------>|
+        |                            |                          | -----------------------------------\
+        |                            |                          |-| lookup more relevant information |
+        |                            |                          | |----------------------------------|
+        |                            |                          |
+        |                      useful hash of person attributes |
+        |<------------------------------------------------------|
+        |                            |                          |
+```
