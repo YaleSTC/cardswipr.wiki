@@ -69,3 +69,38 @@ YaleLDAP->YaleIDLookup: useful hash of person attributes
         |<----------------------------------------------------|
         |                          |                          |
 ```
+
+## NetID or Email Lookup
+```
+object YaleIDLookup YaleLDAP2 YaleLDAP
+YaleIDLookup->YaleLDAP2: netid or email
+note right of YaleLDAP2: lookup in LDAP
+YaleLDAP2->YaleIDLookup: uid
+YaleIDLookup->YaleLDAP: uid
+note right of YaleLDAP: lookup more relevant information
+YaleLDAP->YaleIDLookup: useful hash of person attributes
+```
+```
++---------------+        +-----------+            +-----------+
+| YaleIDLookup  |        | YaleLDAP2 |            | YaleLDAP  |
++---------------+        +-----------+            +-----------+
+        |                      |                        |
+        | netid or email       |                        |
+        |--------------------->|                        |
+        |                      | -----------------\     |
+        |                      |-| lookup in LDAP |     |
+        |                      | |----------------|     |
+        |                      |                        |
+        |                  uid |                        |
+        |<---------------------|                        |
+        |                      |                        |
+        | uid                  |                        |
+        |---------------------------------------------->|
+        |                      |                        | -----------------------------------\
+        |                      |                        |-| lookup more relevant information |
+        |                      |                        | |----------------------------------|
+        |                      |                        |
+        |              useful hash of person attributes |
+        |<----------------------------------------------|
+        |                      |                        |
+```
