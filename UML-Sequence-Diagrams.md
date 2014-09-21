@@ -34,3 +34,38 @@ YaleLDAP->YaleIDLookup: useful hash of person attributes
         |<------------------------------------------------------|
         |                            |                          |
 ```
+
+## Prox-Card Lookup
+```
+object YaleIDLookup YaleProxCard YaleLDAP
+YaleIDLookup->YaleProxCard: prox card number
+note right of YaleProxCard: lookup in Oracle
+YaleProxCard->YaleIDLookup: uid
+YaleIDLookup->YaleLDAP: uid
+note right of YaleLDAP: lookup more relevant information
+YaleLDAP->YaleIDLookup: useful hash of person attributes
+```
+```
++---------------+          +---------------+            +-----------+
+| YaleIDLookup  |          | YaleProxCard  |            | YaleLDAP  |
++---------------+          +---------------+            +-----------+
+        |                          |                          |
+        | prox card number         |                          |
+        |------------------------->|                          |
+        |                          | -------------------\     |
+        |                          |-| lookup in Oracle |     |
+        |                          | |------------------|     |
+        |                          |                          |
+        |                      uid |                          |
+        |<-------------------------|                          |
+        |                          |                          |
+        | uid                      |                          |
+        |---------------------------------------------------->|
+        |                          |                          | -----------------------------------\
+        |                          |                          |-| lookup more relevant information |
+        |                          |                          | |----------------------------------|
+        |                          |                          |
+        |                    useful hash of person attributes |
+        |<----------------------------------------------------|
+        |                          |                          |
+```
