@@ -1,4 +1,4 @@
-Relevant UMLs of the application, using http://weidagang.github.io/text-diagram/
+Relevant UML Sequence Diagrams of the application, using http://weidagang.github.io/text-diagram/
 
 ## Magnetic Card-Swipe Lookup
 ```
