@@ -5,8 +5,8 @@ Relevant UML Sequence Diagrams of the application, using http://weidagang.github
 object YaleIDLookup YaleCardSwipe YaleLDAP
 YaleIDLookup->YaleCardSwipe: magnetic id number
 note right of YaleCardSwipe: lookup in Oracle
-YaleCardSwipe->YaleIDLookup: uid
-YaleIDLookup->YaleLDAP: uid
+YaleCardSwipe->YaleIDLookup: UPI
+YaleIDLookup->YaleLDAP: UPI
 note right of YaleLDAP: lookup more relevant information
 YaleLDAP->YaleIDLookup: useful hash of person attributes
 ```
@@ -21,10 +21,10 @@ YaleLDAP->YaleIDLookup: useful hash of person attributes
         |                            |-| lookup in Oracle |     |
         |                            | |------------------|     |
         |                            |                          |
-        |                        uid |                          |
+        |                        UPI |                          |
         |<---------------------------|                          |
         |                            |                          |
-        | uid                        |                          |
+        | UPI                        |                          |
         |------------------------------------------------------>|
         |                            |                          | -----------------------------------\
         |                            |                          |-| lookup more relevant information |
@@ -40,8 +40,8 @@ YaleLDAP->YaleIDLookup: useful hash of person attributes
 object YaleIDLookup YaleProxCard YaleLDAP
 YaleIDLookup->YaleProxCard: prox card number
 note right of YaleProxCard: lookup in Oracle
-YaleProxCard->YaleIDLookup: uid
-YaleIDLookup->YaleLDAP: uid
+YaleProxCard->YaleIDLookup: UPI
+YaleIDLookup->YaleLDAP: UPI
 note right of YaleLDAP: lookup more relevant information
 YaleLDAP->YaleIDLookup: useful hash of person attributes
 ```
@@ -56,10 +56,10 @@ YaleLDAP->YaleIDLookup: useful hash of person attributes
         |                          |-| lookup in Oracle |     |
         |                          | |------------------|     |
         |                          |                          |
-        |                      uid |                          |
+        |                      UPI |                          |
         |<-------------------------|                          |
         |                          |                          |
-        | uid                      |                          |
+        | UPI                      |                          |
         |---------------------------------------------------->|
         |                          |                          | -----------------------------------\
         |                          |                          |-| lookup more relevant information |
@@ -75,8 +75,8 @@ YaleLDAP->YaleIDLookup: useful hash of person attributes
 object YaleIDLookup YaleLDAP2 YaleLDAP
 YaleIDLookup->YaleLDAP2: netid or email
 note right of YaleLDAP2: lookup in LDAP
-YaleLDAP2->YaleIDLookup: uid
-YaleIDLookup->YaleLDAP: uid
+YaleLDAP2->YaleIDLookup: UPI
+YaleIDLookup->YaleLDAP: UPI
 note right of YaleLDAP: lookup more relevant information
 YaleLDAP->YaleIDLookup: useful hash of person attributes
 ```
@@ -91,10 +91,10 @@ YaleLDAP->YaleIDLookup: useful hash of person attributes
         |                      |-| lookup in LDAP |     |
         |                      | |----------------|     |
         |                      |                        |
-        |                  uid |                        |
+        |                  UPI |                        |
         |<---------------------|                        |
         |                      |                        |
-        | uid                  |                        |
+        | UPI                  |                        |
         |---------------------------------------------->|
         |                      |                        | -----------------------------------\
         |                      |                        |-| lookup more relevant information |
