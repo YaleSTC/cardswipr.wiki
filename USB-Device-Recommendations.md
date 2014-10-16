@@ -1,6 +1,6 @@
 ## Magstripe
 ### IDTech
-card swipe reader is good
+This brand worked for us!
 ```
 ID Tech MiniMag 2 USB Interface, Keyboard Emulation, 3-Track, Black
 Item #: 7506442
@@ -8,7 +8,7 @@ Ship weight: 0.38 lbs.
 ```
 
 ### Magtek
-Didn't work for us
+This brand didn't work for us
 
 ## Prox Card
 ### RFIdeas PCProx
