@@ -1,4 +1,4 @@
-## Magstripe
+## Magstripe Reader Devices
 ### IDTech
 This brand worked for us!
 ```
@@ -10,7 +10,7 @@ Ship weight: 0.38 lbs.
 ### Magtek
 This brand didn't work for us
 
-## Prox Card
+## Prox Card Reader Devices
 ### RFIdeas PCProx
 Must be configured once on a Windows machine, but can be used on any computer.
 
