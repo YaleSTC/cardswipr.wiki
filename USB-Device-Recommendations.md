@@ -5,8 +5,7 @@ This brand worked for us!
 ```
 ~$50
 ID Tech MiniMag 2 USB Interface, Keyboard Emulation, 3-Track, Black
-Item #: 7506442
-Ship weight: 0.38 lbs
+SciQuest Item #: 7506442
 ```
 
 ### Magtek
