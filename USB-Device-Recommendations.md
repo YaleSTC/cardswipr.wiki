@@ -1,21 +1,24 @@
 ## Magstripe Reader Devices
+Yale IDs have a [magnetic stripe](http://en.wikipedia.org/wiki/Magnetic_stripe_card) on them, which allows you to swipe the card.
 ### IDTech
 This brand worked for us!
 ```
+~$50
 ID Tech MiniMag 2 USB Interface, Keyboard Emulation, 3-Track, Black
 Item #: 7506442
-Ship weight: 0.38 lbs.
+Ship weight: 0.38 lbs
 ```
 
 ### Magtek
 This brand didn't work for us
 
 ## Prox Card Reader Devices
+Yale's IDs are also [proximity card](http://en.wikipedia.org/wiki/Proximity_card), which allow you to tap the ID instead of swipe.
 ### RFIdeas PCProx
 Must be configured once on a Windows machine, but can be used on any computer.
 
 ```
-$150
+~$150
 Gov Connection Item #9358455
 rfideas.com
 ```
