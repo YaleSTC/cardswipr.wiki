@@ -1,0 +1,24 @@
+## Magstripe
+### IDTech
+card swipe reader is good
+```
+ID Tech MiniMag 2 USB Interface, Keyboard Emulation, 3-Track, Black
+Item #: 7506442
+Ship weight: 0.38 lbs.
+```
+
+### Magtek
+Didn't work for us
+
+## Prox Card
+### RFIdeas PCProx
+Must be configured once on a Windows machine, but can be used on any computer.
+
+```
+$150
+Gov Connection Item #9358455
+rfideas.com
+```
+
+By default it only returns the last 5 digits, but Yale uses all 10 digits on the ID card. The RFIdeas software from their website enables you to configure the device. The configuration is stored directly on the card reader device, so once done you never have to do it again. Once configured, the device works on any computer via plug and play - it works like a keyboard input, you can test it out in Word or Excel.
+
