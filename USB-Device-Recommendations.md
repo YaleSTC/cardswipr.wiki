@@ -53,6 +53,6 @@ Casey Watts has successfully used [this adapter](http://www.amazon.com/TruWire-O
 I've heard there's a (much more expensive) bluetooth device for each of these (magstripe/prox) that can do the same sort of thing. I just haven't found any devices that just attach directly to an iPad (like the one Sam and Lynn are using) and produce keyboard input without an SDK, but I hope those exist.
 
 #### Square
-Square won't work with this software.
+Square won't work with CardSwipr.
 
 To use a Square device you would have to have their proprietary audio decoder (it goes in the audio jack!). CardSwipr depends on these devices providing keyboard input to work. If you'd like to see how complex the decoder would be, check out 0this article](http://www.instructables.com/id/Read-any-magnetic-strip-card-with-a-Square-reader-/).
