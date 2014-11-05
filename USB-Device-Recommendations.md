@@ -1,14 +1,14 @@
-- Recommended Prox Card = `~$150 - Gov Connection Item #9358455 - rfideas.com` (needs configuration)
-- Recommended Magstripe Card = `pending`
+- Recommended Prox Card = `~$150 - SciQuest Part Number = 9358455` (needs configuration)
+- Recommended Magstripe Card = `~$65 - SciQuest Part Number = 6634063`
 
 ## Prox Card Reader Devices
-Yale's IDs are also [proximity card](http://en.wikipedia.org/wiki/Proximity_card), which allow you to tap the ID instead of swipe.
+Yale's IDs are [proximity cards](http://en.wikipedia.org/wiki/Proximity_card), which allow you to tap the ID instead of swipe.
 #### RFIdeas PCProx
 Must be configured once on a Windows machine, but can be used on any computer.
 
 ```
 ~$150
-Gov Connection Item #9358455
+SciQuest Part Number: 15612860
 rfideas.com
 ```
 
@@ -21,12 +21,22 @@ By default it only returns the last 5 digits, but Yale uses all 10 digits on the
 ## Magstripe Reader Devices
 Yale IDs have a [magnetic stripe](http://en.wikipedia.org/wiki/Magnetic_stripe_card) on them, which allows you to swipe the card.
 
-#### IDTech
-This brand worked for us!
+#### IDTech Omni™, Barcode & MagStripe Reader 
+Omni™, Barcode & MagStripe Reader works the best of the magstripe readers tested.
+
+```
+~$65
+IDTech Omni™, Barcode & MagStripe Reader 
+SciQuest Part Number: 6634063
+```
+
+#### IDTech MiniMag
+This model works only intermittently. Sometimes it scans the barcode twice, which the software can't process properly.
+
 ```
 ~$50
 ID Tech MiniMag 2 USB Interface, Keyboard Emulation, 3-Track, Black
-SciQuest Item #: 7506442
+SciQuest Part Number: 7506442
 ```
 
 #### Magtek
