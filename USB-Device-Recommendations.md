@@ -1,5 +1,5 @@
-- Recommended Prox Card = `~$150 - SciQuest Part Number = 9358455` (needs configuration)
-- Recommended Magstripe Card = `~$65 - SciQuest Part Number = 6634063`
+- Recommended Prox Card (needs configuration) = `~$150` - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "9358455"
+- Recommended Magstripe Card = `~$165` - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "6634063"
 
 ## Prox Card Reader Devices
 Yale's IDs are [proximity cards](http://en.wikipedia.org/wiki/Proximity_card), which allow you to tap the ID instead of swipe.
