@@ -2,7 +2,7 @@ This page is a crowdsourced list of devices that have / haven't worked for peopl
 
 Already know you want one? Just get one of these:
 - Prox Card (needs [configuration](RFIdeas PCProx Configuration)) = `~$150` - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "9358455"
-- Magstripe Card = `~$165` - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "6634063"
+- Magstripe Card = `~$65` - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "6634063"
 
 ## Prox Card Reader Devices
 Yale's IDs are [proximity cards](http://en.wikipedia.org/wiki/Proximity_card), which allow you to tap the ID instead of swipe.
