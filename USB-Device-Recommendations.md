@@ -1,3 +1,6 @@
+- Recommended Prox Card = `~$150 - Gov Connection Item #9358455 - rfideas.com` (needs configuration)
+- Recommended Magstripe Card = `pending`
+
 ## Prox Card Reader Devices
 Yale's IDs are also [proximity card](http://en.wikipedia.org/wiki/Proximity_card), which allow you to tap the ID instead of swipe.
 #### RFIdeas PCProx
