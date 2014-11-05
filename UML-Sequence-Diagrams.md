@@ -3,72 +3,38 @@ Relevant UML Sequence Diagrams of the application, using http://weidagang.github
 ## Magnetic Card-Swipe Lookup
 ```
 object YaleIDLookup YaleCardSwipe YaleLDAP
-YaleIDLookup->YaleCardSwipe: magnetic id number
-note right of YaleCardSwipe: lookup in Oracle
+YaleIDLookup->YaleCardSwipe: magnetic or prox number
+note right of YaleCardSwipe: lookup in YaleIDCardLookup API
 YaleCardSwipe->YaleIDLookup: UPI
 YaleIDLookup->YaleLDAP: UPI
-note right of YaleLDAP: lookup more relevant information
+note right of YaleLDAP: directory lookup (LDAP)
 YaleLDAP->YaleIDLookup: useful hash of person attributes
 ```
 ```
-+---------------+            +---------------+            +-----------+
-| YaleIDLookup  |            | YaleCardSwipe |            | YaleLDAP  |
-+---------------+            +---------------+            +-----------+
-        |                            |                          |
-        | magnetic id number         |                          |
-        |--------------------------->|                          |
-        |                            | -------------------\     |
-        |                            |-| lookup in Oracle |     |
-        |                            | |------------------|     |
-        |                            |                          |
-        |                        UPI |                          |
-        |<---------------------------|                          |
-        |                            |                          |
-        | UPI                        |                          |
-        |------------------------------------------------------>|
-        |                            |                          | -----------------------------------\
-        |                            |                          |-| lookup more relevant information |
-        |                            |                          | |----------------------------------|
-        |                            |                          |
-        |                      useful hash of person attributes |
-        |<------------------------------------------------------|
-        |                            |                          |
++---------------+                 +---------------+                          +-----------+
+| YaleIDLookup  |                 | YaleCardSwipe |                          | YaleLDAP  |
++---------------+                 +---------------+                          +-----------+
+        |                                 |                                        |
+        | magnetic or prox number         |                                        |
+        |-------------------------------->|                                        |
+        |                                 | ---------------------------------\     |
+        |                                 |-| lookup in YaleIDCardLookup API |     |
+        |                                 | |--------------------------------|     |
+        |                                 |                                        |
+        |                             UPI |                                        |
+        |<--------------------------------|                                        |
+        |                                 |                                        |
+        | UPI                             |                                        |
+        |------------------------------------------------------------------------->|
+        |                                 |                                        | --------------------------\
+        |                                 |                                        |-| directory lookup (LDAP) |
+        |                                 |                                        | |-------------------------|
+        |                                 |                                        |
+        |                                 |       useful hash of person attributes |
+        |<-------------------------------------------------------------------------|
+        |                                 |                                        |
 ```
 
-## Prox-Card Lookup
-```
-object YaleIDLookup YaleProxCard YaleLDAP
-YaleIDLookup->YaleProxCard: prox card number
-note right of YaleProxCard: lookup in Oracle
-YaleProxCard->YaleIDLookup: UPI
-YaleIDLookup->YaleLDAP: UPI
-note right of YaleLDAP: lookup more relevant information
-YaleLDAP->YaleIDLookup: useful hash of person attributes
-```
-```
-+---------------+          +---------------+            +-----------+
-| YaleIDLookup  |          | YaleProxCard  |            | YaleLDAP  |
-+---------------+          +---------------+            +-----------+
-        |                          |                          |
-        | prox card number         |                          |
-        |------------------------->|                          |
-        |                          | -------------------\     |
-        |                          |-| lookup in Oracle |     |
-        |                          | |------------------|     |
-        |                          |                          |
-        |                      UPI |                          |
-        |<-------------------------|                          |
-        |                          |                          |
-        | UPI                      |                          |
-        |---------------------------------------------------->|
-        |                          |                          | -----------------------------------\
-        |                          |                          |-| lookup more relevant information |
-        |                          |                          | |----------------------------------|
-        |                          |                          |
-        |                    useful hash of person attributes |
-        |<----------------------------------------------------|
-        |                          |                          |
-```
 
 ## NetID or Email Lookup
 ```
@@ -77,7 +43,7 @@ YaleIDLookup->YaleLDAP2: netid or email
 note right of YaleLDAP2: lookup in LDAP
 YaleLDAP2->YaleIDLookup: UPI
 YaleIDLookup->YaleLDAP: UPI
-note right of YaleLDAP: lookup more relevant information
+note right of YaleLDAP: directory lookup (LDAP)
 YaleLDAP->YaleIDLookup: useful hash of person attributes
 ```
 ```
@@ -96,9 +62,9 @@ YaleLDAP->YaleIDLookup: useful hash of person attributes
         |                      |                        |
         | UPI                  |                        |
         |---------------------------------------------->|
-        |                      |                        | -----------------------------------\
-        |                      |                        |-| lookup more relevant information |
-        |                      |                        | |----------------------------------|
+        |                      |                        | --------------------------\
+        |                      |                        |-| directory lookup (LDAP) |
+        |                      |                        | |-------------------------|
         |                      |                        |
         |              useful hash of person attributes |
         |<----------------------------------------------|
