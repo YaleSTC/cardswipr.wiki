@@ -1,11 +1,11 @@
 This page is a crowdsourced list of devices that have / haven't worked for people at Yale. This is not a Yale official endorsement. Use these recommendations at your own risk (but we tried to make them the best we could!).
 
 Already know you want one? Just get one of these:
-- <img src="https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/ProxCardReader.jpg" alt="Example Prox Card Reader" height="30px"> Prox Card
+- <img src="https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/ProxCardReader.jpg" alt="Example Prox Card Reader" height="30px"> Prox Card Reader
   - (needs [configuration](RFIdeas PCProx Configuration))
   - `~$150`
   - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "9358455"
-- <img src="https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/MagstripeReader.jpg" alt="Example Magstripe Reader" height="30px"> Magstripe Card
+- <img src="https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/MagstripeReader.jpg" alt="Example Magstripe Reader" height="30px"> Magstripe Card Reader
   - `~$65`
   - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "6634063"
 
