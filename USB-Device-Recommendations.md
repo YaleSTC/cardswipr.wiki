@@ -31,3 +31,14 @@ SciQuest Item #: 7506442
 
 #### Magtek
 This brand didn't work for us
+
+## Mobile Devices
+#### USB to Phone Adapter (OTG)
+The devices above may work with a USB to Phone Adapter (OTG).
+- Android devices tend to have these easily available online.
+- Apple devices may work with a "camera connection kit", although this is untested.
+
+Casey Watts has successfully used [this adapter](http://www.amazon.com/TruWire-OTG-cable-Galaxy-Note/dp/B00JPHFA2C/ref=sr_1_7?ie=UTF8&qid=1414009566&sr=8-7&keywords=otg+galaxy+s5) with both prox and magstripe readers.
+
+#### Bluetooth
+I've heard there's a (much more expensive) bluetooth device for each of these (magstripe/prox) that can do the same sort of thing. I just haven't found any devices that just attach directly to an iPad (like the one Sam and Lynn are using) and produce keyboard input without an SDK, but I hope those exist.
