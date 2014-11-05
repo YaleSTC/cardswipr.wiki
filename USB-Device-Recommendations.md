@@ -1,4 +1,7 @@
-- Recommended Prox Card (needs configuration) = `~$150` - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "9358455"
+This page is a crowdsourced list of devices that have / haven't worked for people at Yale. This is not a Yale official endorsement. Use these recommendations at your own risk (but we tried to make them the best we could!).
+
+Already know you want one? Just get one of these:
+- Recommended Prox Card (needs configuration, see below) = `~$150` - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "9358455"
 - Recommended Magstripe Card = `~$165` - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "6634063"
 
 ## Prox Card Reader Devices
