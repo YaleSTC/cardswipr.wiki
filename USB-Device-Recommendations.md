@@ -5,6 +5,8 @@ Already know you want one? Just get one of these:
 - Magstripe Card = `~$65` - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "6634063"
 
 ## Prox Card Reader Devices
+![Example Prox Card Reader](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/ProxCardReader.jpg)
+
 Yale's IDs are [proximity cards](http://en.wikipedia.org/wiki/Proximity_card), which allow you to tap the ID instead of swipe.
 #### RFIdeas PCProx
 Must be configured once on a Windows machine, but can be used on any computer.
@@ -19,6 +21,7 @@ rfideas.com
 
 ## Magstripe Reader Devices
 Yale IDs have a [magnetic stripe](http://en.wikipedia.org/wiki/Magnetic_stripe_card) on them, which allows you to swipe the card.
+![Example Magstripe Reader](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/MagstripeReader.jpg)
 
 #### IDTech Omni™, Barcode & MagStripe Reader 
 Omni™, Barcode & MagStripe Reader works the best of the magstripe readers tested.
@@ -43,6 +46,7 @@ This brand didn't work for us
 
 ## Mobile Devices
 #### USB to Phone Adapter (OTG)
+![Example OTG Adapter](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/OTGCable.jpg)
 The devices above may work with a USB to Phone Adapter (OTG).
 - Android devices tend to have these easily available online.
 - Apple devices may work with a "camera connection kit", although this is untested.
