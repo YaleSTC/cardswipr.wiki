@@ -15,7 +15,7 @@ Already know you want one? Just get one of these:
 Yale's IDs are [proximity cards](http://en.wikipedia.org/wiki/Proximity_card), which allow you to tap the ID instead of swipe.
 #### RFIdeas PCProx
 
-####[RFIdeas PCProx Configuration Settings](RFIdeas PCProx Configuration)
+##### [RFIdeas PCProx Configuration Settings](RFIdeas PCProx Configuration)
 
 Must be [configured](RFIdeas PCProx Configuration) once on a Windows computer, but can be used on any computer after that.
 
