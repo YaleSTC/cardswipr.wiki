@@ -5,7 +5,7 @@ Already know you want one? Just get one of these:
 - Magstripe Card = `~$65` - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "6634063"
 
 ## Prox Card Reader Devices
-![Example Prox Card Reader](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/ProxCardReader.jpg)
+<img src="https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/ProxCardReader.jpg" alt="Example Prox Card Reader" style="width:200px;">
 
 Yale's IDs are [proximity cards](http://en.wikipedia.org/wiki/Proximity_card), which allow you to tap the ID instead of swipe.
 #### RFIdeas PCProx
