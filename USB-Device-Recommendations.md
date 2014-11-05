@@ -1,8 +1,8 @@
 This page is a crowdsourced list of devices that have / haven't worked for people at Yale. This is not a Yale official endorsement. Use these recommendations at your own risk (but we tried to make them the best we could!).
 
 Already know you want one? Just get one of these:
-- Recommended Prox Card (needs [configuration](RFIdeas PCProx Configuration)) = `~$150` - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "9358455"
-- Recommended Magstripe Card = `~$165` - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "6634063"
+- Prox Card (needs [configuration](RFIdeas PCProx Configuration)) = `~$150` - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "9358455"
+- Magstripe Card = `~$165` - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "6634063"
 
 ## Prox Card Reader Devices
 Yale's IDs are [proximity cards](http://en.wikipedia.org/wiki/Proximity_card), which allow you to tap the ID instead of swipe.
