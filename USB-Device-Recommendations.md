@@ -63,6 +63,7 @@ Casey Watts has successfully used [this adapter](http://www.amazon.com/TruWire-O
 #### Bluetooth
 I've heard there's a (much more expensive) bluetooth device for each of these (magstripe/prox) that can do the same sort of thing. I just haven't found any devices that just attach directly to an iPad (like the one Sam and Lynn are using) and produce keyboard input without an SDK, but I hope those exist.
 
+### Things That Won't Work
 #### Square
 Square won't work with CardSwipr.
 
@@ -72,3 +73,5 @@ To use a Square device you would have to have their proprietary audio decoder (i
 Phone camera won't work with Yale ID cards.
 
 The barcodes are hidden behind a holographic film, and phone cameras normally aren't strong enough to read these.
+
+#### NFC (in phones)
