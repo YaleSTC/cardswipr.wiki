@@ -75,3 +75,6 @@ Phone camera won't work with Yale ID cards.
 The barcodes are hidden behind a holographic film, and phone cameras normally aren't strong enough to read these.
 
 #### NFC (in phones)
+NFC won't work with Yale ID cards.
+
+Yale ID cards are on 125 kHz which is incompatible with phones' NFC readers.
