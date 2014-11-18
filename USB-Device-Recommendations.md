@@ -66,4 +66,4 @@ I've heard there's a (much more expensive) bluetooth device for each of these (m
 #### Square
 Square won't work with CardSwipr.
 
-To use a Square device you would have to have their proprietary audio decoder (it goes in the audio jack!). CardSwipr depends on these devices providing keyboard input to work. If you'd like to see how complex the decoder would be, check out 0this article](http://www.instructables.com/id/Read-any-magnetic-strip-card-with-a-Square-reader-/).
+To use a Square device you would have to have their proprietary audio decoder (it goes in the audio jack!). CardSwipr depends on these devices providing keyboard input to work. If you'd like to see how complex the decoder would be, check out [this article](http://www.instructables.com/id/Read-any-magnetic-strip-card-with-a-Square-reader-/).
