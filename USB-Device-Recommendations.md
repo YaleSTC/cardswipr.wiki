@@ -67,3 +67,8 @@ I've heard there's a (much more expensive) bluetooth device for each of these (m
 Square won't work with CardSwipr.
 
 To use a Square device you would have to have their proprietary audio decoder (it goes in the audio jack!). CardSwipr depends on these devices providing keyboard input to work. If you'd like to see how complex the decoder would be, check out [this article](http://www.instructables.com/id/Read-any-magnetic-strip-card-with-a-Square-reader-/).
+
+#### Phone Camera
+Phone camera won't work with Yale ID cards.
+
+The barcodes are hidden behind a holographic film, and phone cameras normally aren't strong enough to read these.
