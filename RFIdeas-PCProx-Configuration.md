@@ -6,7 +6,17 @@ By default it only returns the last 5 digits, but Yale uses all 10 digits on the
 1. Remove delimeter
   - Select the “Delimiters” Tab – select `FAC / ID delimiter`, the virtual keyboard appears, unselect `Shift` and `:`, then select `<None>` at the bottom. Write to the device.
 
-Configuration Settings
+
+## New Software Configuration Settings
+![Configuration Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx 1.JPG)
+
+![Delimeter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx 2.JPG)
+
+![Delimeter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx 3.JPG)
+
+![Delimeter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx 4.JPG)
+
+## Old Software Configuration Settings
 
 ![Configuration Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/ProxCardConfiguration.png)
 
