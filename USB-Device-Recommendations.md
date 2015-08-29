@@ -77,4 +77,4 @@ The barcodes are hidden behind a holographic film, and phone cameras normally ar
 #### NFC (in phones)
 NFC won't work with Yale ID cards.
 
-Yale ID cards are on 125 kHz which is incompatible with phones' NFC readers.
+Yale ID cards are on 125 kHz which is incompatible with phones' NFC readers (which operate at 13.56 Mhz )
