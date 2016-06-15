@@ -57,6 +57,7 @@ This brand didn't work for us
 The devices above may work with a USB to Phone Adapter (OTG).
 - Android devices tend to have these easily available online.
 - Apple devices may work with a "camera connection kit", although this is untested. [ref](http://www.theipadguide.com/faq/can-i-use-usb-keyboard-ipad)
+ - Keeping in mind that newer Apple mobile hardware would require a [USB-to-Lightning adapter](http://www.apple.com/shop/product/MD821AM/A/lightning-to-usb-camera-adapter)
 
 Casey Watts has successfully used [this adapter](http://www.amazon.com/TruWire-OTG-cable-Galaxy-Note/dp/B00JPHFA2C/ref=sr_1_7?ie=UTF8&qid=1414009566&sr=8-7&keywords=otg+galaxy+s5) with both prox and magstripe readers.
 
