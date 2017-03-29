@@ -13,14 +13,14 @@ By default it only returns the last 5 digits, but Yale uses all 10 digits on the
 Your software should look like this.
 
 ### Configuration Settings Screenshot
-![Configuration Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx 1.JPG)
+![Configuration Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx%201.JPG)
 
 ### Delimeter Settings Screenshots
-![Delimeter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx 2.JPG)
+![Delimeter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx%202.JPG)
 
-![Delimeter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx 3.JPG)
+![Delimeter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx%203.JPG)
 
-![Delimeter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx 4.JPG)
+![Delimeter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx%204.JPG)
 
 ## Old Software Configuration Settings
 If your software looks like this you should probably update to the newer version.
@@ -28,4 +28,3 @@ If your software looks like this you should probably update to the newer version
 ![Configuration Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/ProxCardConfiguration.png)
 
 ![Delimeter Settings](https://github.com/YaleSTC/cardswipr/blob/master/READMEImages/ProxCardReaderDelimeterSettings.jpg)
-
