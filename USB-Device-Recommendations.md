@@ -2,7 +2,7 @@ This page is a crowdsourced list of devices that have / haven't worked for peopl
 
 Already know you want one? Just get one of these:
 - <img src="https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/ProxCardReader.jpg" alt="Example Prox Card Reader" height="30px"> Prox Card Reader
-  - (needs [configuration](RFIdeas PCProx Configuration))
+  - (needs configuration: [[RFIdeas PCProx Configuration]])
   - `~$150`
   - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "9358455"
 - <img src="https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/MagstripeReader.jpg" alt="Example Magstripe Reader" height="30px"> Magstripe Card Reader
