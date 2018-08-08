@@ -5,9 +5,6 @@ Already know you want one? Just get one of these:
   - (needs configuration: [[RFIdeas PCProx Configuration]])
   - `~$150`
   - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "9358455"
-- <img src="https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/MagstripeReader.jpg" alt="Example Magstripe Reader" height="30px"> Magstripe Card Reader
-  - `~$65`
-  - Search [SciQuest](https://solutions.sciquest.com/apps/Router/ExternalAuth/NetId?OrgName=Yale) for "6634063"
 
 ## Prox Card Reader Devices
 <img src="https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/ProxCardReader.jpg" alt="Example Prox Card Reader" width="200px">
@@ -24,31 +21,6 @@ Must be [configured](RFIdeas PCProx Configuration) once on a Windows computer, b
 SciQuest Part Number: 15612860
 rfideas.com
 ```
-
-## Magstripe Reader Devices
-Yale IDs have a [magnetic stripe](http://en.wikipedia.org/wiki/Magnetic_stripe_card) on them, which allows you to swipe the card.
-<img src="https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/MagstripeReader.jpg" alt="Example Magstripe Reader" width="200px">
-
-#### IDTech Omni™, Barcode & MagStripe Reader 
-Omni™, Barcode & MagStripe Reader works the best of the magstripe readers tested.
-
-```
-~$65
-IDTech Omni™, Barcode & MagStripe Reader 
-SciQuest Part Number: 6634063
-```
-
-#### IDTech MiniMag
-This model works only intermittently. Sometimes it scans the barcode twice, which the software can't process properly.
-
-```
-~$50
-ID Tech MiniMag 2 USB Interface, Keyboard Emulation, 3-Track, Black
-SciQuest Part Number: 7506442
-```
-
-#### Magtek
-This brand didn't work for us
 
 ## Mobile Devices
 #### USB to Phone Adapter (OTG)
