@@ -9,7 +9,7 @@ By default it only returns the last 5 digits, but Yale uses all 10 digits on the
   - ID digits = `5`
 3. Remove the default delimiter; there should be no delimiter between the FAC and ID digits
   - Select the `Delimiters` Tab – select `FAC / ID delimiter`, the virtual keyboard appears, unselect `Shift` and `:`, then select `<None>` at the bottom.
-OR
+- OR -
   - Select `F01`/`FAC` and click `Clear` below the keyboard icon, then select `F02`/`ID` and click `Clear` below the keyboard icon.
 4. Click `Write Settings` which will send these configuration settings to the reader
 5. Test swipe within configuration utility and make sure the `Output test area` (green box at the bottom) shows output in the format `FFFFFIIIII` e.g. 0001155523 - The first 5 digits are the FAC digits, the second 5 digits are the ID digits with no delimiter between them.
