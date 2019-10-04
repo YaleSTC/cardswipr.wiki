@@ -4,6 +4,7 @@ By default it only returns the last 5 digits, but Yale uses all 10 digits on the
 
 1. Connect the device
 1. Set data format settings according to the first screenshot
+  - 
 1. Remove the default delimeter
   - Select the “Delimiters” Tab – select `FAC / ID delimiter`, the virtual keyboard appears, unselect `Shift` and `:`, then select `<None>` at the bottom.
 1. Write to the device.
@@ -15,16 +16,16 @@ Your software should look like this.
 ### Configuration Settings Screenshot
 ![Configuration Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx%201.JPG)
 
-### Delimeter Settings Screenshots
-![Delimeter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx%202.JPG)
+### Delimiter Settings Screenshots
+![Delimiter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx%202.JPG)
 
-![Delimeter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx%203.JPG)
+![Delimiter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx%203.JPG)
 
-![Delimeter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx%204.JPG)
+![Delimiter Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/pcProx%204.JPG)
 
 ## Old Software Configuration Settings
 If your software looks like this you should probably update to the newer version.
 
 ![Configuration Settings](https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/ProxCardConfiguration.png)
 
-![Delimeter Settings](https://github.com/YaleSTC/cardswipr/blob/master/READMEImages/ProxCardReaderDelimeterSettings.jpg)
+![Delimiter Settings](https://github.com/YaleSTC/cardswipr/blob/master/READMEImages/ProxCardReaderDelimeterSettings.jpg)
