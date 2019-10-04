@@ -10,7 +10,7 @@ Already know you want one? Just get one of these:
 ## Prox Card Reader Devices
 <img src="https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/ProxCardReader.jpg" alt="Example Prox Card Reader" width="200px">
 
-Yale's IDs are [proximity cards](http://en.wikipedia.org/wiki/Proximity_card), which allow you to tap the ID instead of swipe.
+Yale's IDs are HID [proximity cards](http://en.wikipedia.org/wiki/Proximity_card), which allow you to tap the ID instead of swipe.
 #### RFIdeas PCProx
 
 ##### [RFIdeas PCProx Configuration Settings](RFIdeas PCProx Configuration)
@@ -18,9 +18,10 @@ Yale's IDs are [proximity cards](http://en.wikipedia.org/wiki/Proximity_card), w
 Must be [configured](RFIdeas PCProx Configuration) once on a Windows computer, but can be used on any computer after that.
 
 ```
-~$150
-SciQuest Part Number: 15612860
-rfideas.com
+~$155-160
+RDR-6081AKU (GovConnection Item #: 9358455) or
+RDR-6081AKU-78X (GovConnection Item #: 15612860)
+RFIDeas.com - provides technical support via chat and phone to assist with configuration
 ```
 
 ## Mobile Devices
