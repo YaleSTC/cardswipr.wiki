@@ -21,7 +21,7 @@ Must be [configured](RFIdeas PCProx Configuration) once on a Windows computer, b
 ~$155-160
 RDR-6081AKU (GovConnection Item #: 9358455) or
 RDR-6081AKU-78X (GovConnection Item #: 15612860)
-[RFIDeas.com](https://www.rfideas.com/support/product-support) - provides technical support via chat and phone
+RFIDeas.com - provides technical support via chat and phone
 ```
 
 ## Mobile Devices
