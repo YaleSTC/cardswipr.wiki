@@ -4,7 +4,8 @@ By default it only returns the last 5 digits, but Yale uses all 10 digits on the
 
 1. Connect the device
 1. Set data format settings according to the first screenshot
-  - 
+  - FAC digits = '5'
+  - ID digits = '5'
 1. Remove the default delimeter
   - Select the “Delimiters” Tab – select `FAC / ID delimiter`, the virtual keyboard appears, unselect `Shift` and `:`, then select `<None>` at the bottom.
 1. Write to the device.
