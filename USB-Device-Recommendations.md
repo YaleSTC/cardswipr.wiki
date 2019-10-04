@@ -4,7 +4,8 @@ Already know you want one? Just get one of these:
 - <img src="https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/ProxCardReader.jpg" alt="Example Prox Card Reader" height="30px"> Prox Card Reader
   - (needs configuration: [[RFIDeas PCProx Configuration]])
   - `~$155-160` on GovConnection
-  - Must be either model RDR-6081AKU (GovConnect. Item #: 9358455) or RDR-6081AKU-78X (GovConnect. Item #: 15612860), DO NOT BUY model RDR-6G82AKU it will NOT work with our badges which are HID prox cards.
+  - Must be either model RDR-6081AKU (GovConnect. Item #: 9358455) or RDR-6081AKU-78X (GovConnect. Item #: 15612860)
+  - DO NOT BUY model RDR-6G82AKU it will NOT work with our badges which are HID prox cards.
 
 ## Prox Card Reader Devices
 <img src="https://github.com/YaleSTC/cardswipr/raw/master/READMEImages/ProxCardReader.jpg" alt="Example Prox Card Reader" width="200px">
