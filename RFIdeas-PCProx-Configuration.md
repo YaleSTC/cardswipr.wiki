@@ -7,9 +7,9 @@ By default it only returns the last 5 digits, but Yale uses all 10 digits on the
 2. Set Data Format or Extended settings (depending on your model) according to the first screenshot
   - FAC digits = `5`
   - ID digits = `5`
-3. Remove the default delimiter; there should be no delimiter between the FAC and ID digits. Use option a or b depending on your reader model / utility version
-  a. Select the `Delimiters` Tab – select `FAC / ID delimiter`, the virtual keyboard appears, unselect `Shift` and `:`, then select `<None>` at the bottom.
-  b. Select `F01`/`FAC` and click `Clear` below the keyboard icon, then select `F02`/`ID` and click `Clear` below the keyboard icon.
+3. Remove the default delimiter; there should be no delimiter between the FAC and ID digits. Use one of the following options depending on your reader model / utility version
+  - A. Select the `Delimiters` Tab – select `FAC / ID delimiter`, the virtual keyboard appears, unselect `Shift` and `:`, then select `<None>` at the bottom.
+  - B. Select `F01`/`FAC` and click `Clear` below the keyboard icon, then select `F02`/`ID` and click `Clear` below the keyboard icon.
 4. Click `Write Settings` which will send these configuration settings to the reader
 5. Test swipe within configuration utility and make sure the `Output test area` (green box at the bottom) shows output in the format `FFFFFIIIII` e.g. 0001155523 - The first 5 digits are the FAC digits, the second 5 digits are the ID digits with no delimiter between them.
 6. Test swipe with an event (existing or create a new one) in Cardswipr <https://cardswipr.yale.edu/>. 
